@@ -1,0 +1,11 @@
+2026-12-22T16:11:15+00:00 fw-edge-01 action=ALLOW src_ip=10.0.2.21 dst_ip=142.250.190.46 src_port=51422 dst_port=443 proto=TCP bytes_in=14200 bytes_out=3200 rule=outbound-https
+2026-12-22T16:13:40+00:00 fw-edge-01 action=ALLOW src_ip=10.0.2.34 dst_ip=52.94.236.248 src_port=49810 dst_port=443 proto=TCP bytes_in=28400 bytes_out=4150 rule=outbound-https
+2026-12-22T16:14:10+00:00 fw-edge-01 action=ALLOW src_ip=185.220.101.42 dst_ip=10.0.2.15 src_port=44312 dst_port=443 proto=TCP bytes_in=920 bytes_out=5400 rule=inbound-web-https
+2026-12-22T16:14:35+00:00 fw-edge-01 action=DROP src_ip=185.220.101.42 dst_ip=10.0.2.15 src_port=51204 dst_port=3306 proto=TCP bytes_in=64 bytes_out=0 rule=block-external-db
+2026-12-22T16:14:38+00:00 fw-edge-01 action=DROP src_ip=185.220.101.42 dst_ip=10.0.2.15 src_port=51209 dst_port=22 proto=TCP bytes_in=64 bytes_out=0 rule=block-external-ssh
+2026-12-22T16:17:28+00:00 fw-edge-01 action=ALLOW src_ip=185.220.101.42 dst_ip=10.0.2.15 src_port=48910 dst_port=443 proto=TCP bytes_in=480 bytes_out=18420 rule=inbound-web-https
+2026-12-22T16:21:05+00:00 fw-edge-01 action=ALLOW src_ip=10.0.2.21 dst_ip=172.217.16.142 src_port=52110 dst_port=443 proto=TCP bytes_in=19100 bytes_out=2890 rule=outbound-https
+2026-12-22T16:24:15+00:00 fw-edge-01 action=ALLOW src_ip=10.0.2.15 dst_ip=185.220.101.42 src_port=39412 dst_port=8443 proto=TCP bytes_in=1240 bytes_out=154820000 rule=outbound-https
+2026-12-22T16:26:30+00:00 fw-edge-01 action=ALLOW src_ip=10.0.2.15 dst_ip=185.220.101.42 src_port=39488 dst_port=8443 proto=TCP bytes_in=1510 bytes_out=210450000 rule=outbound-https
+2026-12-22T16:28:40+00:00 fw-edge-01 action=ALLOW src_ip=10.0.2.15 dst_ip=185.220.101.42 src_port=39540 dst_port=8443 proto=TCP bytes_in=1180 bytes_out=189300000 rule=outbound-https
+2026-12-22T16:30:12+00:00 fw-edge-01 action=ALLOW src_ip=10.0.2.34 dst_ip=142.250.190.46 src_port=50112 dst_port=443 proto=TCP bytes_in=9800 bytes_out=2100 rule=outbound-https
